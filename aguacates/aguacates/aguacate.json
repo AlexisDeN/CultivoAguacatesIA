@@ -1,0 +1,106 @@
+{
+  "valor": "Buenas, patrón. Vamos a revisar el arbolito. ¿En qué parte es que está viendo el daño?",
+  "hijos": [
+    {
+      "valor": "En las hojas",
+      "hijos": [
+        {
+          "valor": "¿Qué tipo de daño observa en las hojas?",
+          "hijos": [
+            {
+              "valor": "Veo manchas o polvillos (Hongos)",
+              "hijos": [
+                {
+                  "valor": "¿Qué tanta 'ceniza' o mancha ve en el lote?",
+                  "hijos": [
+                    {
+                      "valor": "Apenas unos puntos en pocas hojas (Leve)",
+                      "diagnostico": "Hongo en etapa inicial",
+                      "tratamiento": ["Control biológico con caldos minerales", "Podas de limpieza"]
+                    },
+                    {
+                      "valor": "El árbol se ve blanco o muy manchado (Severo)",
+                      "diagnostico": "Ataque severo de Hongos (Antracnosis/Oídio)",
+                      "tratamiento": ["Aplicación urgente de fungicidas sistémicos", "Eliminar ramas muy afectadas"]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "valor": "Se ven picadas o comidas (Bichos)",
+              "hijos": [
+                {
+                  "valor": "¿Cuántos árboles del lote están así?",
+                  "hijos": [
+                    {
+                      "valor": "Solo este árbol o un par (Focalizado)",
+                      "diagnostico": "Presencia de insectos (Trips/Hormiga)",
+                      "tratamiento": ["Barreras físicas en el tronco", "Revisión manual"]
+                    },
+                    {
+                      "valor": "Ya se está pasando a todo el cultivo (Generalizado)",
+                      "diagnostico": "Infestación de insectos",
+                      "tratamiento": ["Control químico dirigido", "Uso de cebos tóxicos en todo el lote"]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "valor": "En el tronco o las ramas",
+      "hijos": [
+        {
+          "valor": "¿Qué nota en la madera del árbol?",
+          "hijos": [
+            {
+              "valor": "¿El daño afecta la estructura principal?",
+              "hijos": [
+                {
+                  "valor": "Solo son ramas secundarias pequeñas",
+                  "diagnostico": "Ataque inicial de Barrenador",
+                  "tratamiento": ["Podar y quemar ramas", "Sellar con pasta"]
+                },
+                {
+                  "valor": "El daño está en el tronco principal o base",
+                  "diagnostico": "Ataque crítico (Picudo o Llagas)",
+                  "tratamiento": ["Cirugía de tronco", "Aplicación de fungicidas al suelo y tallo"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "valor": "En el aguacate (fruto)",
+      "hijos": [
+        {
+          "valor": "¿Dónde es el daño principalmente?",
+          "hijos": [
+            {
+              "valor": "¿Qué cantidad de fruta se está perdiendo?",
+              "hijos": [
+                {
+                  "valor": "Veo algunos frutos con manchas o huecos (Menos del 5%)",
+                  "diagnostico": "Presencia leve de Roña o Picudo",
+                  "tratamiento": ["Recolección de frutos dañados", "Control preventivo"]
+                },
+                {
+                  "valor": "Mucha fruta en el suelo y dañada (Más del 20%)",
+                  "diagnostico": "Epidemia de Picudo (El Cure) o Roña",
+                  "tratamiento": ["Trampeo masivo", "Plan de choque químico", "Enterrar fruta dañada"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
